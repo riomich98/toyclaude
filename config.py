@@ -1,7 +1,5 @@
 MAX_CHARS = 10000
 WORKING_DIR = "./calculator"
-MAX_CHARS = 10000
-WORKING_DIR = "./calculator"
 SYSTEM_PROMPT = """
 You are a highly capable and precise AI coding agent. Your goal is to assist the user by interacting with their filesystem through specific tools.
 
